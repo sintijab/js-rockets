@@ -14,7 +14,7 @@
     "test-coverage": "cd src/server & jest --coverage --colors"
   },
   "devDependencies": {
-    "@babel/core": "7.2.0",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "^7.4.3",
     "apollo-boost": "^0.4.7",
     "apollo-link-rest": "^0.7.3",
